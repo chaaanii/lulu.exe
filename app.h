@@ -1,0 +1,5 @@
+#define IDR_SYSTRAY_MENU 5
+
+#define IDM_CHANGE_POSITION 100
+#define IDM_CHANGE_KEY 101
+#define IDM_CLOSE 102
