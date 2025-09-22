@@ -1,0 +1,6 @@
+#define IDR_SYSTRAY_MENU 5
+
+#define IDI_APP_ICON  101
+
+#define IDM_OPEN_SETTINGS 100
+#define IDM_CLOSE 102

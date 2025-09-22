@@ -1,0 +1,10 @@
+^C:\USERS\COCO\DESKTOP\LULU.EXE-DEV\BUILD\CMAKEFILES\091AF63668F78C223A6FCA6225B2F7DA\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/coco/Desktop/lulu.exe-dev -BC:/Users/coco/Desktop/lulu.exe-dev/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/coco/Desktop/lulu.exe-dev/build/lulu.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

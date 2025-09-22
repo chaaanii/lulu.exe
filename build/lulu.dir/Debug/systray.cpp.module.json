@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "lulu.dir\\Debug\\systray.obj",
+            "outputs": [
+                "C:\\Users\\coco\\Desktop\\lulu.exe-dev\\build\\lulu.dir\\Debug\\vc143.pdb",
+                "lulu.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}
